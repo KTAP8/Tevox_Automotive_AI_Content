@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Barlow:wght@300;400&family=IBM+Plex+Mono&display=swap');
+
+:root {
+  --color-bg:         #1A1A1A;
+  --color-surface:    #2E2E2E;
+  --color-accent:     #D10721;
+  --color-text:       #F5F5F5;
+  --color-text-muted: #888888;
+  --color-hover:      #FF3A5C;
+  --color-border:     #DDDDDD;
+
+  --font-display:  'Rajdhani', sans-serif;
+  --font-heading:  'Rajdhani', sans-serif;
+  --font-body:     'Barlow', sans-serif;
+  --font-mono:     'IBM Plex Mono', monospace;
+
+  --radius-card:  8px;
+  --radius-input: 4px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 300;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-input);
+  font-size: 1rem;
+  transition: background-color 0.15s ease;
+}
+
+select, input, textarea {
+  min-height: 44px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-input);
+  padding: 0 12px;
+  width: 100%;
+}
+
+select:focus, input:focus, textarea:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
